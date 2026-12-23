@@ -1,0 +1,3 @@
+interface:
+  display_name: "3D 环境与性能验证"
+  short_description: "用小场景验证保存重开与渲染，再实测大场景的资源和时间预算"
